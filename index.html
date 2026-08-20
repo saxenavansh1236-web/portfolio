@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Vansh Saxena — Cybersecurity Engineer</title>
+
+<!-- ═══ SEO ═══ -->
+<meta name="description" content="Vansh Saxena — Cybersecurity Engineer specialising in VAPT, penetration testing, honeypot systems, OSINT platforms, and secure Flask applications. B.Tech CSE (Cyber Security), DBS Global University, Dehradun. Open to internships."/>
+<meta name="keywords" content="Vansh Saxena, Cybersecurity Engineer, VAPT, Penetration Testing, OSINT, Honeypot, Flask Security, Ethical Hacking, Dehradun, Internship"/>
+<meta name="author" content="Vansh Saxena"/>
+<meta name="robots" content="index, follow"/>
+
+<!-- ═══ OPEN GRAPH ═══ -->
+<meta property="og:type"        content="website"/>
+<meta property="og:url"         content="https://saxenavansh1236-web.github.io/"/>
+<meta property="og:title"       content="Vansh Saxena — Cybersecurity Engineer"/>
+<meta property="og:description" content="VAPT · OSINT · Penetration Testing · Honeypot Systems · Secure Flask Apps. B.Tech CSE (Cyber Security) student open to internships and junior roles."/>
+<meta property="og:image"       content="https://saxenavansh1236-web.github.io/og-image.png"/>
+<meta property="og:image:width"  content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt"   content="Vansh Saxena — Cybersecurity Engineer portfolio preview"/>
+<meta property="og:site_name"   content="Vansh Saxena Portfolio"/>
+<meta property="og:locale"      content="en_IN"/>
+
+<!-- ═══ TWITTER / X CARD ═══ -->
+<meta name="twitter:card"        content="summary_large_image"/>
+<meta name="twitter:title"       content="Vansh Saxena — Cybersecurity Engineer"/>
+<meta name="twitter:description" content="VAPT · OSINT · Penetration Testing · Honeypot Systems · Secure Flask Apps. Open to internships."/>
+<meta name="twitter:image"       content="https://saxenavansh1236-web.github.io/og-image.png"/>
+<meta name="twitter:image:alt"   content="Vansh Saxena — Cybersecurity Engineer"/>
+
+<meta name="theme-color" content="#0A0D12"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:      #0A0D12;
+  --bg2:     #10141C;
+  --bg3:     #151A23;
+  --card:    #12161F;
+  --line:    rgba(255,255,255,.08);
+  --line2:   rgba(255,255,255,.14);
+  --accent:  #5B9DFF;     /* steel blue — signal, not neon */
+  --accent2: #C9A15C;     /* muted brass — used sparingly for rank/labels */
+  --text:    #E7EAEE;
+  --text-dim:#8A93A3;
+  --text-mut:#5C6474;
+  --serif:   'Source Serif 4', Georgia, serif;
+  --sans:    'Inter', sans-serif;
+  --mono:    'IBM Plex Mono', monospace;
+}
+
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text-dim);font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:hidden}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--text-mut);border-radius:2px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ─── NAV ─── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  height:68px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 64px;
+  background:rgba(10,13,18,.88);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.nav-logo{
+  font-family:var(--serif);font-size:19px;font-weight:600;color:var(--text);
+  letter-spacing:.01em;
+}
+.nav-logo em{font-style:normal;color:var(--accent)}
+.nav-links{display:flex;gap:38px;list-style:none}
+.nav-links a{
+  font-family:var(--mono);font-size:11px;color:var(--text-dim);
+  text-decoration:none;letter-spacing:.08em;text-transform:uppercase;
+  transition:color .2s;position:relative;padding-bottom:4px;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:1px;
+  background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-hire{
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  padding:9px 22px;border:1px solid var(--line2);color:var(--text);
+  border-radius:2px;text-decoration:none;
+  transition:all .25s;box-shadow:0 0 0 0 rgba(91,157,255,0);
+}
+.nav-hire:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 14px rgba(91,157,255,.2)}
+
+/* ─── HERO ─── */
+#hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1.15fr .85fr;
+  padding-top:68px;
+  position:relative;
+}
+.hero-left{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:80px 64px 80px;
+  border-right:1px solid var(--line);
+  position:relative;
+}
+.hero-right{
+  display:flex;align-items:center;justify-content:center;
+  padding:80px 56px;
+}
+
+.hero-eyebrow{
+  display:flex;align-items:center;gap:12px;
+  font-family:var(--mono);font-size:11px;color:var(--accent);
+  letter-spacing:.14em;text-transform:uppercase;margin-bottom:28px;
+  opacity:0;animation:fadein .6s .2s forwards;
+}
+.hero-eyebrow-bar{width:28px;height:1px;background:var(--accent)}
+
+.hero-name{
+  font-family:var(--serif);
+  font-size:clamp(46px,5.4vw,74px);font-weight:600;color:var(--text);
+  line-height:1.05;letter-spacing:-.01em;
+  opacity:0;animation:fadein .7s .35s forwards;
+}
+.hero-name .accent{color:var(--accent);font-style:italic}
+
+.hero-sub{
+  font-family:var(--mono);font-size:13px;
+  color:var(--text-dim);margin:22px 0 26px;
+  letter-spacing:.02em;font-weight:400;
+  opacity:0;animation:fadein .6s .5s forwards;
+}
+.hero-sub b{color:var(--text);font-weight:500}
+
+.hero-desc{
+  font-size:16px;color:var(--text-dim);max-width:480px;
+  line-height:1.85;margin-bottom:40px;
+  opacity:0;animation:fadein .6s .65s forwards;
+}
+.hero-desc strong{color:var(--text);font-weight:500}
+
+.hero-btns{
+  display:flex;gap:14px;flex-wrap:wrap;
+  opacity:0;animation:fadein .6s .8s forwards;
+}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:13px 26px;background:var(--accent);color:#0A0D12;
+  font-family:var(--mono);font-weight:600;font-size:12px;
+  letter-spacing:.04em;text-transform:uppercase;
+  border-radius:2px;text-decoration:none;
+  transition:all .2s;box-shadow:0 0 0 0 rgba(91,157,255,0);
+}
+.btn-primary:hover{background:#7AB0FF;transform:translateY(-1px);box-shadow:0 0 22px rgba(91,157,255,.35)}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 26px;border:1px solid var(--line2);color:var(--text);
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;
+  border-radius:2px;text-decoration:none;transition:all .2s;
+  box-shadow:0 0 0 0 rgba(91,157,255,0);
+}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 16px rgba(91,157,255,.18)}
+
+/* ─── TERMINAL (signature element) ─── */
+.terminal{
+  width:100%;max-width:480px;
+  background:var(--bg2);
+  border:1px solid var(--line2);
+  border-radius:6px;overflow:hidden;
+  font-family:var(--mono);
+  opacity:0;animation:fadein .8s 1s forwards, term-breathe 5s ease-in-out 1.8s infinite;
+}
+@keyframes term-breathe{
+  0%,100%{box-shadow:0 0 0 rgba(91,157,255,0)}
+  50%{box-shadow:0 0 26px rgba(91,157,255,.10)}
+}
+.term-bar{
+  display:flex;align-items:center;gap:8px;padding:12px 18px;
+  background:var(--bg3);border-bottom:1px solid var(--line);
+}
+.tdot{width:9px;height:9px;border-radius:50%;background:var(--text-mut);opacity:.5}
+.term-title{font-size:11px;color:var(--text-mut);margin-left:8px;letter-spacing:.04em}
+.term-body{padding:26px;font-size:12.5px;line-height:2.05}
+.t-prompt{color:var(--accent);margin-right:8px}
+.t-cmd{color:var(--text)}
+.t-val{color:var(--text)}
+.t-ok{color:var(--text-dim)}
+.t-ok b{color:var(--accent);font-weight:500}
+.t-warn{color:var(--accent2)}
+.t-dim{color:var(--text-mut)}
+.t-cursor{
+  display:inline-block;width:7px;height:1em;
+  background:var(--accent);vertical-align:middle;
+  box-shadow:0 0 6px rgba(91,157,255,.6);
+  animation:blink-cursor 1s step-end infinite;
+}
+@keyframes blink-cursor{0%,100%{opacity:1}50%{opacity:0}}
+
+/* ─── ABOUT ─── */
+#about{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.about-title{margin-bottom:0}
+.about-body p{font-size:15px;color:var(--text-dim);line-height:1.9;margin-bottom:18px;max-width:620px}
+.about-body strong{color:var(--text);font-weight:600}
+.about-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+@media(max-width:900px){
+  .about-grid{grid-template-columns:1fr;gap:28px}
+}
+
+/* ─── CREDENTIAL STRIP ─── */
+#statusbar{
+  background:var(--bg2);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.status-row{
+  display:flex;flex-wrap:wrap;
+}
+.status-item{
+  display:flex;align-items:baseline;gap:8px;
+  font-family:var(--mono);font-size:11px;color:var(--text-dim);
+  padding:16px 32px;border-right:1px solid var(--line);
+  letter-spacing:.02em;
+}
+.status-item .v{color:var(--text)}
+
+/* ─── STATS ─── */
+#stats{
+  background:var(--bg);
+  padding:0;
+  display:grid;grid-template-columns:repeat(4,1fr);
+}
+.stat-card{
+  padding:44px 32px;
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.stat-num{
+  font-family:var(--serif);font-size:44px;font-weight:600;
+  color:var(--text);line-height:1;margin-bottom:10px;
+}
+.stat-num em{color:var(--accent);font-style:normal;font-size:26px}
+.stat-label{font-family:var(--mono);font-size:10px;color:var(--text-mut);text-transform:uppercase;letter-spacing:.1em}
+
+/* ─── SECTIONS ─── */
+section{padding:110px 64px;position:relative}
+.eyebrow{
+  display:flex;align-items:center;gap:12px;
+  font-family:var(--mono);font-size:10px;color:var(--accent);
+  letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;
+}
+.eyebrow-line{height:1px;width:28px;background:var(--accent)}
+.sec-title{
+  font-family:var(--serif);
+  font-size:clamp(30px,3.2vw,42px);font-weight:600;color:var(--text);
+  letter-spacing:-.01em;margin-bottom:64px;line-height:1.1;
+}
+.sec-title em{color:var(--accent);font-style:italic}
+
+/* ─── SKILLS ─── */
+#skills{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--line)}
+.skill-card{
+  background:var(--bg2);
+  padding:32px;
+}
+.sk-title{
+  font-family:var(--mono);font-size:11px;color:var(--text);
+  text-transform:uppercase;letter-spacing:.08em;margin-bottom:18px;
+  padding-bottom:14px;border-bottom:1px solid var(--line);
+}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.chip{
+  font-family:var(--mono);font-size:10.5px;color:var(--text-dim);
+  background:var(--bg);border:1px solid var(--line);
+  padding:5px 11px;letter-spacing:.02em;
+}
+
+/* ─── PROJECTS ─── */
+#projects{background:var(--bg)}
+.proj-list{display:flex;flex-direction:column;gap:1px;background:var(--line)}
+.proj-card{
+  background:var(--bg);
+  padding:48px 56px 48px 48px;
+  display:grid;grid-template-columns:1fr auto;gap:40px;
+  position:relative;
+  border-left:2px solid transparent;
+  transition:border-color .3s,background .3s,transform .3s ease,box-shadow .3s ease;
+}
+.proj-card:hover{
+  border-left-color:var(--accent);background:var(--bg2);
+  transform:translateY(-3px);
+  box-shadow:0 14px 32px rgba(0,0,0,.28),0 0 18px rgba(91,157,255,.06);
+}
+.proj-tag{
+  font-family:var(--mono);font-size:10px;color:var(--accent);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px;
+}
+.proj-name{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--text);margin-bottom:14px;letter-spacing:-.01em;line-height:1.25}
+.proj-desc{font-size:14.5px;color:var(--text-dim);line-height:1.85;margin-bottom:22px;max-width:660px}
+.proj-feats{list-style:none;margin-bottom:26px;display:flex;flex-direction:column;gap:9px}
+.proj-feats li{
+  font-size:13.5px;color:var(--text-dim);
+  padding-left:18px;position:relative;line-height:1.65;
+}
+.proj-feats li::before{
+  content:'';position:absolute;left:0;top:9px;
+  width:5px;height:1px;background:var(--accent);
+}
+.proj-feats li strong{color:var(--text);font-weight:500}
+.proj-stack{display:flex;flex-wrap:wrap;gap:7px}
+.stag{
+  font-family:var(--mono);font-size:10px;color:var(--text-dim);
+  background:var(--bg2);border:1px solid var(--line);
+  padding:4px 11px;letter-spacing:.02em;
+}
+.proj-num{
+  font-family:var(--serif);font-size:15px;font-weight:600;
+  color:var(--text-mut);line-height:1;
+  align-self:flex-start;user-select:none;
+  padding-top:4px;
+}
+
+/* project screenshot gallery */
+.proj-shots{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:10px;margin-bottom:26px;
+}
+.proj-shots img{
+  width:100%;display:block;border:1px solid var(--line2);
+  border-radius:3px;cursor:zoom-in;
+  transition:border-color .2s,transform .2s;
+}
+.proj-shots img:hover{border-color:var(--accent);transform:translateY(-2px)}
+
+.proj-extra{display:none}
+.proj-extra.show{display:flex;flex-direction:column;gap:1px;background:var(--line)}
+
+.proj-more-wrap{display:flex;justify-content:center;margin-top:1px}
+.btn-more{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 34px;background:var(--bg2);color:var(--text);
+  font-family:var(--mono);font-weight:500;font-size:12px;
+  letter-spacing:.06em;text-transform:uppercase;
+  border:1px solid var(--line2);border-radius:2px;cursor:pointer;
+  transition:all .2s;width:100%;justify-content:center;
+}
+.btn-more:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 16px rgba(91,157,255,.18)}
+.btn-more .arrow{transition:transform .3s;font-size:10px}
+.btn-more.open .arrow{transform:rotate(180deg)}
+
+.proj-link{
+  display:inline-flex;align-items:center;gap:8px;margin-top:18px;
+  font-family:var(--mono);font-size:10px;color:var(--accent);
+  border:1px solid rgba(91,157,255,.3);padding:7px 15px;text-decoration:none;
+  letter-spacing:.05em;text-transform:uppercase;transition:background .2s,border-color .2s;
+}
+.proj-link:hover{background:rgba(91,157,255,.08);border-color:var(--accent)}
+
+/* lightbox */
+#lightbox{
+  display:none;position:fixed;inset:0;z-index:500;
+  background:rgba(10,13,18,.94);backdrop-filter:blur(6px);
+  align-items:center;justify-content:center;padding:40px;cursor:zoom-out;
+}
+#lightbox.open{display:flex}
+#lightbox img{max-width:100%;max-height:90vh;border:1px solid var(--line2);border-radius:4px}
+
+/* ─── CERTIFICATIONS ─── */
+#certifications{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:1px;background:var(--line)}
+.cert-card{
+  background:var(--bg2);padding:36px;
+  display:grid;grid-template-columns:44px 1fr;gap:22px;align-items:start;
+}
+.cert-ico{
+  width:44px;height:44px;border:1px solid var(--line2);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-weight:600;color:var(--accent);font-size:16px;
+}
+.cert-org{font-family:var(--mono);font-size:9px;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;margin-bottom:7px}
+.cert-name{font-size:16px;font-weight:600;color:var(--text);margin-bottom:7px}
+.cert-meta{font-family:var(--mono);font-size:10px;color:var(--text-mut);margin-bottom:14px}
+.cert-desc{font-size:13.5px;color:var(--text-dim);line-height:1.75}
+
+/* ─── EDUCATION ─── */
+#education{background:var(--bg)}
+.edu-card{
+  background:var(--card);border:1px solid var(--line);
+  padding:44px;max-width:740px;
+  display:grid;grid-template-columns:44px 1fr;gap:26px;align-items:start;
+}
+.edu-ico{
+  width:44px;height:44px;border:1px solid var(--line2);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-weight:600;color:var(--accent);font-size:18px;
+}
+.edu-spec{font-family:var(--mono);font-size:10px;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;margin-bottom:9px}
+.edu-degree{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--text);margin-bottom:6px;line-height:1.3}
+.edu-school{font-size:14px;color:var(--text-dim);margin-bottom:18px}
+.edu-chips{display:flex;flex-wrap:wrap;gap:7px}
+.edu-chip{
+  font-family:var(--mono);font-size:10px;color:var(--text-dim);
+  background:var(--bg2);border:1px solid var(--line);
+  padding:5px 12px;
+}
+
+/* ─── RESUME ─── */
+#resume{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.resume-wrap{max-width:860px}
+.resume-toolbar{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;
+  margin-bottom:16px;
+}
+.resume-file{font-family:var(--mono);font-size:11px;color:var(--text-dim);letter-spacing:.04em}
+.resume-dl{padding:10px 22px;font-size:11px}
+.resume-frame{
+  border:1px solid var(--line2);border-radius:6px;overflow:hidden;
+  background:var(--bg);
+}
+.resume-embed{width:100%;height:80vh;display:block;border:0}
+.resume-fallback{padding:24px;font-size:14px;color:var(--text-dim)}
+@media(max-width:900px){
+  .resume-embed{height:60vh}
+}
+
+/* ─── CONTACT ─── */
+#contact{background:var(--bg2);text-align:center;border-top:1px solid var(--line)}
+.contact-inner{max-width:680px;margin:0 auto}
+.contact-headline{
+  font-family:var(--serif);
+  font-size:clamp(32px,4.4vw,54px);font-weight:600;color:var(--text);
+  letter-spacing:-.01em;line-height:1.1;margin-bottom:22px;
+}
+.contact-headline em{color:var(--accent);font-style:italic}
+.contact-sub{font-size:15px;color:var(--text-dim);max-width:440px;margin:0 auto 48px;line-height:1.8}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line)}
+.c-card{
+  display:flex;align-items:center;gap:16px;
+  padding:24px 22px;background:var(--bg2);
+  text-decoration:none;transition:background .2s;text-align:left;
+}
+.c-card:hover{background:var(--bg3)}
+.c-ico{
+  width:38px;height:38px;border:1px solid var(--line2);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.c-label{font-family:var(--mono);font-size:9px;color:var(--text-mut);text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}
+.c-val{font-size:13px;color:var(--text);font-weight:500}
+
+/* ─── FOOTER ─── */
+footer{
+  padding:28px 64px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+  background:var(--bg);
+}
+footer p{font-family:var(--mono);font-size:10px;color:var(--text-mut);letter-spacing:.04em}
+.status-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--mono);font-size:10px;color:var(--accent);
+  border:1px solid rgba(91,157,255,.25);
+  padding:6px 14px;letter-spacing:.06em;
+}
+.status-badge::before{
+  content:'';width:6px;height:6px;background:var(--accent);border-radius:50%;
+}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadein{to{opacity:1}}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .hero-eyebrow,.hero-name,.hero-sub,.hero-desc,.hero-btns,.terminal{animation:none!important;opacity:1!important}
+}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:900px){
+  #hero{grid-template-columns:1fr}
+  .hero-left{border-right:none;border-bottom:1px solid var(--line)}
+  .hero-right{display:none}
+  nav{padding:0 20px}
+  .nav-links{display:none}
+  section{padding:72px 20px}
+  #hero .hero-left{padding:64px 20px 48px}
+  #stats{grid-template-columns:repeat(2,1fr)}
+  .stat-card{padding:28px 20px}
+  footer{padding:20px}
+  .contact-grid{grid-template-columns:1fr}
+  .proj-card{grid-template-columns:1fr;padding:36px 24px}
+  .proj-num{display:none}
+  .status-item{padding:12px 18px}
+}
+</style>
+</head>
+<body>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="this.classList.remove('open')">
+  <img id="lightbox-img" src="" alt="Project screenshot enlarged"/>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Vansh <em>Saxena</em></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:saxavansh1236@gmail.com" class="nav-hire">Hire Me →</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow"><span class="hero-eyebrow-bar"></span>Cybersecurity Engineer · Dehradun, IN</div>
+    <h1 class="hero-name">Vansh <span class="accent">Saxena</span></h1>
+    <p class="hero-sub">Penetration Tester &nbsp;·&nbsp; <b>OSINT Developer</b> &nbsp;·&nbsp; Threat Analyst</p>
+    <p class="hero-desc">I build <strong>secure web applications</strong> and cybersecurity tools focused on <strong>vulnerability assessment</strong>, OSINT investigations, threat analysis, and defensive security automation.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View My Work ↗</a>
+      <a href="#contact" class="btn-ghost">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="terminal">
+      <div class="term-bar">
+        <div class="tdot"></div>
+        <div class="tdot"></div>
+        <div class="tdot"></div>
+        <span class="term-title">security_profile.sh</span>
+      </div>
+      <div class="term-body" id="term-body">
+        <div><span class="t-prompt">$</span><span class="t-cmd"> whoami</span></div>
+        <div class="t-val" id="l1" style="opacity:0">vansh_saxena</div>
+        <div id="l2" style="opacity:0;margin-top:8px"><span class="t-prompt">$</span><span class="t-cmd"> cat specialization.txt</span></div>
+        <div class="t-ok" id="l3" style="opacity:0">— <b>VAPT</b> &amp; Penetration Testing</div>
+        <div class="t-ok" id="l4" style="opacity:0">— <b>OSINT</b> &amp; Digital Footprint Analysis</div>
+        <div class="t-ok" id="l5" style="opacity:0">— <b>Honeypot</b> &amp; Deception Systems</div>
+        <div class="t-ok" id="l6" style="opacity:0">— <b>AI-driven</b> Threat Detection</div>
+        <div id="l7" style="opacity:0;margin-top:8px"><span class="t-prompt">$</span><span class="t-cmd"> cat status.txt</span></div>
+        <div id="l8" style="opacity:0"><span class="t-warn">[OPEN]</span> <span class="t-val">Available for Internships</span></div>
+        <div id="l9" style="opacity:0"><span class="t-dim">loc:</span> <span class="t-val">DBS Global University, Dehradun</span></div>
+        <div id="l10" style="opacity:0"><span class="t-dim">projects:</span> <span class="t-val">6 · incl. Face Search Tool</span></div>
+        <div style="margin-top:8px"><span class="t-prompt">$</span> <span class="t-cursor"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="eyebrow"><span class="eyebrow-line"></span>About Me</div>
+  <div class="about-grid">
+    <h2 class="sec-title about-title">Cybersecurity student<br>building <em>real systems</em></h2>
+    <div class="about-body">
+      <p>I'm Vansh Saxena, a third-year B.Tech student in Computer Science &amp; Engineering (Cyber Security) at DBS Global University, Dehradun.</p>
+      <p>I'm passionate about cybersecurity, digital forensics, OSINT (Open Source Intelligence), web application security, and AI-powered security solutions. I enjoy building real-world security projects that solve practical problems, and continuously improving my technical skills through hands-on learning.</p>
+      <p>My career objective is to become a skilled cybersecurity professional specializing in <strong>Blue Team operations</strong>, threat detection, incident response, and security automation — contributing to secure digital systems while keeping pace with emerging technologies and industry best practices.</p>
+      <div class="about-chips">
+        <span class="edu-chip">3rd Year B.Tech CSE</span>
+        <span class="edu-chip">Cyber Security Specialization</span>
+        <span class="edu-chip">Blue Team &amp; Threat Detection</span>
+        <span class="edu-chip">Digital Forensics</span>
+        <span class="edu-chip">OSINT</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIAL STRIP -->
+<div id="statusbar">
+  <div class="status-row">
+    <div class="status-item">VAPT Specialist <span class="v">· Active</span></div>
+    <div class="status-item">OSINT &amp; Recon <span class="v">· 30+ Modules</span></div>
+    <div class="status-item">Tools <span class="v">Kali · Wireshark · Aircrack-ng</span></div>
+    <div class="status-item">Python / Flask <span class="v">· Scikit-learn · Groq AI</span></div>
+    <div class="status-item">HCL Certified <span class="v">45h Training</span></div>
+    <div class="status-item">Status <span class="v">Open to Internships</span></div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="stat-card reveal">
+    <div class="stat-num" data-count="6">0<em>+</em></div>
+    <div class="stat-label">Security Projects</div>
+  </div>
+  <div class="stat-card reveal">
+    <div class="stat-num" data-count="15">0<em>+</em></div>
+    <div class="stat-label">Tools &amp; Frameworks</div>
+  </div>
+  <div class="stat-card reveal">
+    <div class="stat-num" data-count="45">0<em>h</em></div>
+    <div class="stat-label">Industry Training</div>
+  </div>
+  <div class="stat-card reveal">
+    <div class="stat-num" data-count="1">0<em>×</em></div>
+    <div class="stat-label">HCL Certification</div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="eyebrow"><span class="eyebrow-line"></span>Technical Stack</div>
+  <h2 class="sec-title">What I <em>Work With</em></h2>
+  <div class="skills-grid">
+
+    <div class="skill-card reveal">
+      <div class="sk-title">Cybersecurity</div>
+      <div class="tags">
+        <span class="chip">VAPT</span><span class="chip">Penetration Testing</span><span class="chip">Network Security</span>
+        <span class="chip">Vulnerability Assessment</span><span class="chip">Threat Analysis</span>
+        <span class="chip">MITRE ATT&amp;CK</span><span class="chip">CVE Analysis</span>
+        <span class="chip">Phishing Detection</span><span class="chip">Security Hardening</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="sk-title">OSINT &amp; Recon</div>
+      <div class="tags">
+        <span class="chip">Domain/IP Recon</span><span class="chip">Subdomain Enum</span><span class="chip">EXIF Forensics</span>
+        <span class="chip">Breach &amp; Leak Checks</span><span class="chip">Link Graph Analysis</span>
+        <span class="chip">VirusTotal · AbuseIPDB</span><span class="chip">URLScan · OTX</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="sk-title">Security Tools</div>
+      <div class="tags">
+        <span class="chip">Kali Linux</span><span class="chip">Wireshark</span><span class="chip">Zenmap</span>
+        <span class="chip">Aircrack-ng</span><span class="chip">Cisco Packet Tracer</span>
+        <span class="chip">VirusTotal API</span><span class="chip">Groq AI</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="sk-title">Programming</div>
+      <div class="tags">
+        <span class="chip">Python</span><span class="chip">JavaScript</span>
+        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">SQL</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="sk-title">Web Development</div>
+      <div class="tags">
+        <span class="chip">Flask</span><span class="chip">SQLite</span>
+        <span class="chip">Jinja2</span><span class="chip">SQLAlchemy</span>
+        <span class="chip">REST APIs</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="sk-title">Application Hardening</div>
+      <div class="tags">
+        <span class="chip">Flask-Talisman</span><span class="chip">Flask-Limiter</span><span class="chip">Flask-Mail</span>
+        <span class="chip">CSP Headers</span><span class="chip">Rate Limiting</span><span class="chip">JWT Auth</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="sk-title">ML / AI Security</div>
+      <div class="tags">
+        <span class="chip">Scikit-learn</span><span class="chip">Machine Learning</span>
+        <span class="chip">URL Classification</span><span class="chip">Threat Modeling</span>
+        <span class="chip">Groq LLaMA 3.3</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="sk-title">Honeypot &amp; Deception</div>
+      <div class="tags">
+        <span class="chip">Honeypot Design</span><span class="chip">Trap Endpoints</span>
+        <span class="chip">IP Geolocation</span><span class="chip">Auto IP Blocking</span>
+        <span class="chip">Telegram Alerts</span><span class="chip">Email Alerts</span>
+        <span class="chip">TOTP 2FA</span><span class="chip">CLI Tools</span>
+        <span class="chip">Attack Simulation</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="eyebrow"><span class="eyebrow-line"></span>Selected Work</div>
+  <h2 class="sec-title">Projects That <em>Matter</em></h2>
+  <div class="proj-list" id="proj-list">
+
+    <!-- 01 — OSINT PLATFORM -->
+    <div class="proj-card reveal">
+      <div>
+        <div class="proj-tag">OSINT · Threat Intel · Python · Flask</div>
+        <h3 class="proj-name">OSINT Platform — Open Source Intelligence Suite</h3>
+        <p class="proj-desc">Self-hosted reconnaissance and investigation platform that scans domains, IPs, emails, phone numbers, usernames, and images, then unifies everything into risk scores, timelines, and an interactive link graph — all behind four independent security layers.</p>
+
+        <div class="proj-shots">
+          <img src="screenshots/osint-scanner.png" alt="OSINT Platform scanner home screen with CAPTCHA" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/osint-image-osint.png" alt="OSINT Platform Image OSINT EXIF metadata extractor" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/osint-dashboard.png" alt="OSINT Platform admin dashboard with scan analytics" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/osint-graph.png" alt="OSINT Platform interactive investigation link graph" loading="lazy" onclick="openLightbox(this.src)">
+        </div>
+
+        <ul class="proj-feats">
+          <li>30+ recon modules: WHOIS, DNS, SSL inspection, subdomain enumeration, port scanning, directory discovery, certificate history, cloud provider detection, and Wayback Machine lookups</li>
+          <li>Threat intelligence fusion across VirusTotal, AbuseIPDB, URLScan.io, AlienVault OTX, dark web monitoring, and paste-site leak detection</li>
+          <li><strong>Image OSINT module</strong> — ExifTool-powered metadata extraction with GPS detection, structured forensic summaries, full raw EXIF table, and one-click JSON export, with strict upload hardening (size caps, extension allow-list, UUID-randomised storage, path-traversal guard, guaranteed post-scan cleanup)</li>
+          <li>Automated Risk Score and Identity Score engines, chronological investigation timelines, and a D3.js-powered interactive link graph connecting every discovered entity</li>
+          <li>Role-based admin panel (Admin/Analyst/Viewer) with case management, scheduled monitoring, SMTP/webhook alerting, audit logs, and CSV/PDF/JSON exports</li>
+          <li>Four-layer defense-in-depth security: Flask-Limiter rate limiting, custom SQL injection guard, HMAC-signed math CAPTCHA, and JWT access/refresh tokens for the API surface</li>
+        </ul>
+        <div class="proj-stack">
+          <span class="stag">Python</span><span class="stag">Flask</span><span class="stag">SQLAlchemy</span>
+          <span class="stag">ExifTool</span><span class="stag">D3.js</span><span class="stag">JWT</span>
+          <span class="stag">VirusTotal API</span><span class="stag">AbuseIPDB</span><span class="stag">OTX</span>
+        </div>
+        <a href="https://github.com/saxenavansh1236-web/OSINT--PROJECT" target="_blank" rel="noopener" class="proj-link">
+          View on GitHub ↗
+        </a>
+      </div>
+      <div class="proj-num">01</div>
+    </div>
+
+    <!-- 02 — VAPT -->
+    <div class="proj-card reveal">
+      <div>
+        <div class="proj-tag">VAPT · Security Tool · Python · Flask</div>
+        <h3 class="proj-name">Vulnerability Scanner Dashboard (VAPT)</h3>
+        <p class="proj-desc">Full-stack automated vulnerability assessment and penetration testing system for network and application security with real-time monitoring, CVE detection, and PDF reporting.</p>
+
+        <div class="proj-shots">
+          <img src="screenshots/vapt-login.png" alt="VAPT Framework Gatekeeper login screen" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/vapt-dashboard.png" alt="Campus Vulnerability Scanner dashboard" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/vapt-admin.png" alt="DGU VAPT admin panel overview" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/vapt-logs.png" alt="VAPT live system logs stream" loading="lazy" onclick="openLightbox(this.src)">
+        </div>
+
+        <ul class="proj-feats">
+          <li>Port scanning, SSL/TLS certificate analysis, and HTTP security header checks to surface exploitable weaknesses</li>
+          <li>Secure admin dashboard with scan history, role-based access control, and real-time threat monitoring</li>
+          <li>CVE-based vulnerability detection with actionable remediation insights</li>
+          <li>Automated PDF report generation for streamlined penetration testing workflows</li>
+        </ul>
+        <div class="proj-stack">
+          <span class="stag">Python</span><span class="stag">Flask</span><span class="stag">HTML/CSS</span>
+          <span class="stag">JavaScript</span><span class="stag">JSON</span>
+        </div>
+        <a href="https://github.com/saxenavansh1236-web/Project-Of-VAPT" target="_blank" rel="noopener" class="proj-link">
+          View on GitHub ↗
+        </a>
+      </div>
+      <div class="proj-num">02</div>
+    </div>
+
+    <!-- 03 — CYBERCRIME PORTAL -->
+    <div class="proj-card reveal">
+      <div>
+        <div class="proj-tag">AI + Security · Groq LLaMA · MITRE ATT&amp;CK</div>
+        <h3 class="proj-name">Cybercrime Complaint Portal</h3>
+        <p class="proj-desc">Secure citizen-facing complaint management system with AI-powered threat analysis, evidence upload, real-time case tracking, and law enforcement investigation workflow.</p>
+
+        <div class="proj-shots">
+          <img src="screenshots/cybercrime-home.png" alt="CyberCrime Portal public landing page" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/cybercrime-login.png" alt="CyberCrime Portal admin login screen" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/cybercrime-dashboard.png" alt="CyberCrime Portal dashboard overview with analytics" loading="lazy" onclick="openLightbox(this.src)">
+          <img src="screenshots/cybercrime-case.png" alt="CyberCrime Portal Kanban-style case management system" loading="lazy" onclick="openLightbox(this.src)">
+        </div>
+
+        <ul class="proj-feats">
+          <li>Groq LLaMA 3.3 70B AI for automated threat analysis, malware classification, IP reputation scoring, and MITRE ATT&amp;CK mapping</li>
+          <li>Defense-in-depth: SQL injection prevention, Flask-Limiter rate limiting, Werkzeug hashing, Flask-Talisman CSP headers</li>
+          <li>Investigator assignment workflow, city-level cybercrime hotspot detection, monthly analytics</li>
+          <li>Automated Gmail alert notifications on new complaint submissions</li>
+        </ul>
+        <div class="proj-stack">
+          <span class="stag">Python</span><span class="stag">Flask</span><span class="stag">Groq API</span>
+          <span class="stag">SQLAlchemy</span><span class="stag">Flask-Talisman</span><span class="stag">Jinja2</span>
+        </div>
+        <a href="https://github.com/saxenavansh1236-web/CyberCrime-Portal" target="_blank" rel="noopener" class="proj-link">
+          View on GitHub ↗
+        </a>
+      </div>
+      <div class="proj-num">03</div>
+    </div>
+
+    <!-- ═══ HIDDEN EXTRA PROJECTS ═══ -->
+    <div class="proj-extra" id="proj-extra">
+
+      <!-- 04 — PHISHING DETECTION -->
+      <div class="proj-card reveal in">
+        <div>
+          <div class="proj-tag">ML Security · Scikit-learn · VirusTotal API</div>
+          <h3 class="proj-name">Phishing URL Detection System</h3>
+          <p class="proj-desc">Machine learning–powered system that classifies URLs as malicious or legitimate in real time, enriched with live VirusTotal threat intelligence and a SOC-ready dashboard.</p>
+
+          <div class="proj-shots">
+            <img src="screenshots/phishing-login.png" alt="Phishing URL Detector login screen" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/phishing-scan.png" alt="Phishing Detector Scan a URL page" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/phishing-dashboard.png" alt="Phishing Detector admin dashboard with scan analytics" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/phishing-detections.png" alt="Phishing Detector detections table" loading="lazy" onclick="openLightbox(this.src)">
+          </div>
+
+          <ul class="proj-feats">
+            <li>Scikit-learn ML model for high-accuracy phishing URL classification</li>
+            <li>VirusTotal API integration for real-time verification and enriched threat intelligence</li>
+            <li>Risk-scoring engine to prioritize high-confidence phishing threats for security analysts</li>
+            <li>Multi-user admin dashboard with analytics panels and scan tracking</li>
+          </ul>
+          <div class="proj-stack">
+            <span class="stag">Python</span><span class="stag">Flask</span><span class="stag">Scikit-learn</span>
+            <span class="stag">SQLite</span><span class="stag">Jinja2</span>
+          </div>
+          <a href="https://github.com/saxenavansh1236-web/phishing-project" target="_blank" rel="noopener" class="proj-link">
+            View on GitHub ↗
+          </a>
+        </div>
+        <div class="proj-num">04</div>
+      </div>
+
+      <!-- 05 — HONEYSHIELD -->
+      <div class="proj-card reveal in">
+        <div>
+          <div class="proj-tag">Honeypot · FinTech Security · Python · Flask</div>
+          <h3 class="proj-name">HoneyShield — FinTech API Security System</h3>
+          <p class="proj-desc">Production-grade honeypot and threat monitoring platform designed for FinTech APIs. Lures, detects, and profiles attackers in real time using 6 decoy trap endpoints, multi-channel alerting, and a live admin dashboard with 2FA.</p>
+
+          <div class="proj-shots">
+            <img src="screenshots/honeyshield-landing.png" alt="HoneyShield landing page — Catch Hackers Before They Strike" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/honeyshield-login.png" alt="HoneyShield administrator login screen" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/honeyshield-dashboard.png" alt="HoneyShield FinTech security dashboard with attack analytics" loading="lazy" onclick="openLightbox(this.src)">
+          </div>
+
+          <ul class="proj-feats">
+            <li>6 honeypot trap endpoints that mimic real FinTech API routes — captures attacker behaviour, payloads, and fingerprints before they reach production</li>
+            <li>SQL injection detection, rate limiting, and automatic IP blocking with scheduled auto-unblock via background scheduler</li>
+            <li>Dual alert channels — instant Email + Telegram notifications on every trap trigger with full payload and IP geolocation data</li>
+            <li>Admin dashboard with TOTP 2FA login, live attack feed, threat analytics, and CLI management tool for incident response</li>
+          </ul>
+          <div class="proj-stack">
+            <span class="stag">Python</span><span class="stag">Flask</span><span class="stag">Honeypot</span>
+            <span class="stag">IP Geolocation</span><span class="stag">Telegram API</span><span class="stag">TOTP 2FA</span><span class="stag">CLI</span>
+          </div>
+          <a href="https://github.com/saxenavansh1236-web/HoneyTrap/tree/main/fintech-honeypot%20project" target="_blank" rel="noopener" class="proj-link">
+            View on GitHub ↗
+          </a>
+        </div>
+        <div class="proj-num">05</div>
+      </div>
+
+      <!-- 06 — FACE SEARCH TOOL -->
+      <div class="proj-card reveal in">
+        <div>
+          <div class="proj-tag">Face Recognition · DeepFace · FastAPI · Vector DB</div>
+          <h3 class="proj-name">Face Search Tool — Vector-Based Face Recognition API</h3>
+          <p class="proj-desc">A FastAPI service that indexes known faces from a closed, consenting dataset and lets you search a new photo against them — matching the same person across different angles, lighting, or days, while rejecting unknown faces. Includes a full auth layer, an admin portal, and a forensic AI/edit-detection screen on every upload.</p>
+
+          <div class="proj-shots">
+            <img src="screenshots/facesearch-api-docs.png" alt="Face Search Tool custom-themed Swagger API docs" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/facesearch-user-login.png" alt="Face Search Tool public user sign-in page" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/facesearch-admin-login.png" alt="Face Search Tool admin portal login screen" loading="lazy" onclick="openLightbox(this.src)">
+            <img src="screenshots/facesearch-admin-dashboard.png" alt="Face Search Tool admin dashboard with indexed faces (previews blurred for privacy)" loading="lazy" onclick="openLightbox(this.src)">
+          </div>
+
+          <ul class="proj-feats">
+            <li>DeepFace-generated 512-dimensional embeddings stored in ChromaDB, with best-of-N matching grouped by <code>person_id</code> and cosine-distance confidence tiers (high/possible/none)</li>
+            <li>Dual auth system — session cookies for the browser and JWT access/refresh tokens for API clients, with per-account lockout after 5 failed attempts and timing-safe credential checks</li>
+            <li>Forensic AI/edit-detection layer on every upload — filename and metadata screening plus Error Level Analysis and noise-consistency checks for composited or AI-generated images</li>
+            <li>Separate admin portal (search, inline edit, bulk delete, CSV/JSON export, full activity log) fully hidden from the public OpenAPI schema</li>
+            <li>Rate-limited auth endpoints (5/min per IP via slowapi), PBKDF2-hashed passwords, and server-side revocation tracking for refresh tokens</li>
+            <li>Custom dark-themed Swagger docs gated behind login, matching the admin portal's visual style</li>
+          </ul>
+          <div class="proj-stack">
+            <span class="stag">Python</span><span class="stag">FastAPI</span><span class="stag">DeepFace</span>
+            <span class="stag">ChromaDB</span><span class="stag">JWT</span><span class="stag">SQLite</span>
+            <span class="stag">slowapi</span><span class="stag">Jinja2</span>
+          </div>
+          <a href="https://github.com/saxenavansh1236-web/face-search" target="_blank" rel="noopener" class="proj-link">
+            View on GitHub ↗
+          </a>
+        </div>
+        <div class="proj-num">06</div>
+      </div>
+
+    </div>
+
+    <div class="proj-more-wrap">
+      <button class="btn-more" id="btn-more" onclick="toggleMoreProjects()">
+        <span id="btn-more-label">View More Projects</span>
+        <span class="arrow">▾</span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="eyebrow"><span class="eyebrow-line"></span>Credentials</div>
+  <h2 class="sec-title">Certifications <em>&amp; Training</em></h2>
+  <div class="cert-grid">
+    <div class="cert-card reveal">
+      <div class="cert-ico">H</div>
+      <div>
+        <div class="cert-org">HCL Technologies</div>
+        <div class="cert-name">Introduction to Network and Operating Systems</div>
+        <div class="cert-meta">45-Hour Industry Skilling Programme &nbsp;·&nbsp; 3 Academic Credits &nbsp;·&nbsp; 2024</div>
+        <p class="cert-desc">OS internals, TCP/IP networking, OS-level security hardening, and network threat surface analysis delivered through an industry curriculum.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="eyebrow"><span class="eyebrow-line"></span>Academic Background</div>
+  <h2 class="sec-title">Education</h2>
+  <div class="edu-card reveal">
+    <div class="edu-ico">B</div>
+    <div>
+      <div class="edu-spec">Cyber Security Specialization</div>
+      <div class="edu-degree">B.Tech — Computer Science &amp; Engineering</div>
+      <div class="edu-school">DBS Global University, Dehradun &nbsp;·&nbsp; Currently Pursuing</div>
+      <div class="edu-chips">
+        <span class="edu-chip">Network Security</span>
+        <span class="edu-chip">Ethical Hacking</span>
+        <span class="edu-chip">Operating Systems</span>
+        <span class="edu-chip">Database Management</span>
+        <span class="edu-chip">Web Development</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <div class="eyebrow"><span class="eyebrow-line"></span>Resume</div>
+  <h2 class="sec-title">Full <em>Resume</em></h2>
+  <div class="resume-wrap reveal">
+    <div class="resume-toolbar">
+      <span class="resume-file">Vansh_Saxena_CV.pdf</span>
+      <a href="resume.pdf" download class="btn-ghost resume-dl">Download PDF ↓</a>
+    </div>
+    <div class="resume-frame">
+      <embed src="resume.pdf" type="application/pdf" class="resume-embed"/>
+      <noscript>
+        <p class="resume-fallback">Your browser can't preview PDFs here — <a href="resume.pdf">open the resume directly</a>.</p>
+      </noscript>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="eyebrow" style="justify-content:center"><span class="eyebrow-line"></span>Let's Connect<span class="eyebrow-line"></span></div>
+    <h2 class="contact-headline">Open to<br><em>Opportunities</em></h2>
+    <p class="contact-sub">Looking for internships, junior roles, or project collaborations in cybersecurity, ethical hacking, OSINT, or secure application development.</p>
+    <div class="contact-grid reveal">
+      <a href="mailto:saxavansh1236@gmail.com" class="c-card">
+        <div class="c-ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B9DFF" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </div>
+        <div><div class="c-label">Email</div><div class="c-val">saxavansh1236@gmail.com</div></div>
+      </a>
+      <a href="tel:+919084302992" class="c-card">
+        <div class="c-ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B9DFF" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.29 6.29l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div><div class="c-label">Phone</div><div class="c-val">+91 90843 02992</div></div>
+      </a>
+      <a href="https://github.com/saxenavansh1236-web" target="_blank" rel="noopener" class="c-card">
+        <div class="c-ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#5B9DFF"><path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.511.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.021C22 6.484 17.522 2 12 2z"/></svg>
+        </div>
+        <div><div class="c-label">GitHub</div><div class="c-val">saxenavansh1236-web</div></div>
+      </a>
+      <a href="https://linkedin.com/in/vansh-saxena-857a43364" target="_blank" rel="noopener" class="c-card">
+        <div class="c-ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#5B9DFF"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </div>
+        <div><div class="c-label">LinkedIn</div><div class="c-val">vansh-saxena-857a43364</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 VANSH SAXENA &nbsp;·&nbsp; B.TECH CSE (CYBER SECURITY) &nbsp;·&nbsp; DBS GLOBAL UNIVERSITY, DEHRADUN</p>
+  <div class="status-badge">AVAILABLE FOR INTERNSHIPS</div>
+</footer>
+
+<script>
+/* ═══ TERMINAL TYPEWRITER ═══ */
+(function(){
+  const lines=[
+    {id:'l1',delay:500},{id:'l2',delay:900},{id:'l3',delay:1200},
+    {id:'l4',delay:1400},{id:'l5',delay:1600},{id:'l6',delay:1800},
+    {id:'l7',delay:2100},{id:'l8',delay:2400},{id:'l9',delay:2600},{id:'l10',delay:2800}
+  ];
+  lines.forEach(({id,delay})=>{
+    setTimeout(()=>{
+      const el=document.getElementById(id);
+      if(el) el.style.opacity='1';
+    },delay);
+  });
+})();
+
+/* ═══ COUNTER ANIMATION ═══ */
+function animateCounter(el,target){
+  let start=0;
+  const dur=1000;
+  const step=timestamp=>{
+    if(!start)start=timestamp;
+    const progress=Math.min((timestamp-start)/dur,1);
+    const ease=1-Math.pow(1-progress,3);
+    el.childNodes[0].textContent=Math.round(ease*target);
+    if(progress<1)requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+/* ═══ INTERSECTION OBSERVER ═══ */
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{
+  if(e.isIntersecting){
+    e.target.classList.add('in');
+    const num=e.target.querySelector('.stat-num[data-count]');
+    if(num&&!num.dataset.done){
+      num.dataset.done='1';
+      animateCounter(num,+num.dataset.count);
+    }
+  }
+}),{threshold:0.12});
+
+document.querySelectorAll('.reveal,.stat-card').forEach(el=>io.observe(el));
+
+/* ═══ VIEW MORE PROJECTS TOGGLE ═══ */
+function toggleMoreProjects(){
+  const extra = document.getElementById('proj-extra');
+  const btn   = document.getElementById('btn-more');
+  const label = document.getElementById('btn-more-label');
+  const isOpen = extra.classList.toggle('show');
+  btn.classList.toggle('open', isOpen);
+  label.textContent = isOpen ? 'Show Less' : 'View More Projects';
+  if(isOpen){
+    extra.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+}
+
+/* ═══ LIGHTBOX FOR PROJECT SCREENSHOTS ═══ */
+function openLightbox(src){
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox').classList.add('open');
+}
+</script>
+</body>
+</html>
